@@ -4,7 +4,7 @@ ThisBuild / scalaVersion := "2.13.8"
 
 lazy val root = (project in file("."))
   .settings(
-    name := "akka-flow-indexer"
+    name := "moneyme"
   )
 
 resolvers += "jitpack.io" at "https://jitpack.io"
